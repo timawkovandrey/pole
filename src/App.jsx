@@ -9,7 +9,7 @@ function App() {
 
   return (
     <>
-      <div>
+      <div> 
         <form>
             <div className="lab">Событие</div>
             <div  className="cnt">Тренировка</div>
